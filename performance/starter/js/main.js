@@ -10,27 +10,27 @@
 // =================================================================
 
 // --- ❌ 改善前のコード（ここから） ---
-const startTime = performance.now();
-while (performance.now() - startTime < 450) {
-  // 初期読み込み時の重い同期処理（メインスレッドをブロックし、画面描画を止めてしまう）
-}
+// const startTime = performance.now();
+// while (performance.now() - startTime < 450) {
+//   // 初期読み込み時の重い同期処理（メインスレッドをブロックし、画面描画を止めてしまう）
+// }
 
-function checkScrollFadeIn() {
-  const elements = document.querySelectorAll(".fade-in");
-  elements.forEach((el) => {
-    const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight * 0.9) {
-      el.classList.add("is-visible");
-    }
-  });
-}
+// function checkScrollFadeIn() {
+//   const elements = document.querySelectorAll(".fade-in");
+//   elements.forEach((el) => {
+//     const rect = el.getBoundingClientRect();
+//     if (rect.top < window.innerHeight * 0.9) {
+//       el.classList.add("is-visible");
+//     }
+//   });
+// }
 
-window.addEventListener("scroll", checkScrollFadeIn);
-window.addEventListener("DOMContentLoaded", checkScrollFadeIn);
+// window.addEventListener("scroll", checkScrollFadeIn);
+// window.addEventListener("DOMContentLoaded", checkScrollFadeIn);
 // --- ❌ 改善前のコード（ここまで） ---
 
 
-/* --- ⭕️ 改善後のコード（IntersectionObserver：コメントを外して使おう！） ---
+// --- ⭕️ 改善後のコード（IntersectionObserver：コメントを外して使おう！） ---
 const observer = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
     if (entry.isIntersecting) {
@@ -41,4 +41,3 @@ const observer = new IntersectionObserver((entries) => {
 });
 
 document.querySelectorAll(".fade-in").forEach((el) => observer.observe(el));
-*/

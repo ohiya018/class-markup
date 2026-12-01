@@ -4,7 +4,7 @@
 // ❌ TODO [Step 4]: CSS内の @import で Webフォント（しかも不要な6ウェイト全て・display=swapなし）を読み込んでいるため、
 // 直列読み込みによる深刻なレンダリングブロックが発生しています！
 // この1行を削除し、index.html の <head> 内で <link rel="preconnect"> と <link> タグ（wght@400;700&display=swap）で読み込もう！
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100;300;400;500;700;900");
+
 
 // --- Variables ---
 $color-text: #e2e8f0;
@@ -76,14 +76,13 @@ p {
 // ❌ TODO [Step 6]: top プロパティをアニメーションさせているため、毎フレーム「レイアウト再計算（Reflow）」が発生しています！
 // position: relative; を消し、top: 24px ➔ transform: translateY(24px) に、top: 0 ➔ transform: translateY(0) に書き換えてGPU合成にしよう！
 .fade-in {
-  position: relative;
   opacity: 0;
-  top: 24px;
-  transition: opacity 0.6s ease, top 0.6s ease;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
 
   &.is-visible {
     opacity: 1;
-    top: 0;
+    transform: translateY(0);
   }
 }
 
@@ -348,10 +347,11 @@ p {
     border-radius: rem(12);
     overflow: hidden;
     border: 1px solid $color-border;
+    aspect-ratio: 16/9;
 
     iframe {
       width: 100%;
-      height: rem(320);
+      height: 100%;
     }
   }
 }
