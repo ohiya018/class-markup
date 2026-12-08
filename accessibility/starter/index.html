@@ -153,7 +153,7 @@
           <div class="form__group">
             <!-- TODO [Step 5]: <label for="user-email"> と autocomplete="email"、aria-describedby="email-hint" を設定しよう -->
             <label class="form__label" for="user-email">メールアドレス <span class="form__badge">必須</span></label>
-            <input autocomplete="email" class="form__input" type="email" id="user-email" name="email" placeholder="メールアドレス（例：info@example.com）" required>
+            <input autocomplete="email" class="form__input" type="email" id="user-email" name="email" placeholder="メールアドレス（例：info@example.com）" required aria-describedby="email-hint">
             <p class="form__hint" id="email-hint">※ご返信先のメールアドレスをご入力ください。</p>
           </div>
           <button class="btn btn--center" type="submit">送信する</button>
