@@ -45,6 +45,10 @@ $breakpoints: (
 // =================================================================
 // TODO [Step 4-1]: 固定ヘッダーの下にフォーカスやアンカーが隠れないよう、html に scroll-padding-top、
 // フォーカス可能要素に scroll-margin-top を設定しよう！
+html {
+  scroll-padding-top: rem(96);
+}
+
 
 body {
   background-color: $color-base;
@@ -52,6 +56,14 @@ body {
   font-size: rem(16);
   font-family: $font-family-base;
   line-height: 1.75;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  scroll-margin-top: rem(96); // Tabキー移動時に固定ヘッダーの下に潜り込むのを防止！
 }
 
 img {
@@ -271,6 +283,14 @@ img {
     color: $color-main;
     font-weight: bold;
     text-decoration: underline;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
   }
 }
 

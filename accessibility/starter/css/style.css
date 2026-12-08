@@ -1,9 +1,21 @@
+html {
+  scroll-padding-top: 6rem;
+}
+
 body {
   background-color: #f8fafc;
   color: #334155;
   font-size: 1rem;
   font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif;
   line-height: 1.75;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  scroll-margin-top: 6rem;
 }
 
 img {
@@ -194,6 +206,14 @@ img {
   color: #0f766e;
   font-weight: bold;
   text-decoration: underline;
+}
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+  .card:hover {
+    transform: none;
+  }
 }
 
 .hero {
