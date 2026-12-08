@@ -28,7 +28,7 @@ $breakpoints: (
 @mixin mq($breakpoint: md) {
   $width: map.get($breakpoints, $breakpoint);
 
-  @media (width >= $width) {
+  @media (width >=$width) {
     @content;
   }
 }
@@ -62,8 +62,9 @@ img {
 
 // ❌ TODO [Step 4-1]: outline: none; のせいでキーボード操作時にフォーカスが一切見えません！
 // これを削除し、:focus-visible { outline: 3px solid #0f766e; outline-offset: 2px; } に書き換えよう！
-*:focus {
-  outline: none;
+:focus-visible {
+  outline: 3px solid $color-main; // 視認性の高いコントラストの枠線
+  outline-offset: 2px; // 要素に被らないよう少し外側に離す
 }
 
 // TODO [Step 2-2]: .visually-hidden クラスをここに追加しよう
