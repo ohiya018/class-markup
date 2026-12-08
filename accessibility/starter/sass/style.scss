@@ -82,6 +82,27 @@ img {
 // TODO [Step 2-2]: .visually-hidden クラスをここに追加しよう
 
 // TODO [Step 4-2]: .skip-link のスタイルをここに追加しよう
+// 視覚的には隠すがスクリーンリーダーとキーボードには認識させる（モダンな Visually Hidden）
+.skip-link {
+  position: fixed;
+  top: rem(16);
+  left: rem(16);
+  z-index: 9999;
+  padding: rem(12) rem(20);
+  border-radius: rem(6);
+  background-color: #111;
+  color: #fff;
+  font-weight: bold;
+  transform: translateY(-200%); // 普段は画面外の上へ隠す
+  transition: transform 0.2s ease;
+
+  // キーボードでフォーカスが当たった瞬間だけ画面内に現れる！
+  &:focus-visible {
+    transform: translateY(0);
+    outline: 3px solid #ffd43b;
+    outline-offset: 2px;
+  }
+}
 
 // =================================================================
 //  Header & Hamburger
