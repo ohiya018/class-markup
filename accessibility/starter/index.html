@@ -23,12 +23,12 @@
       </h1>
 
       <!-- TODO [Step 1-2 & 6-2]: <div> ではなく <button type=" button"> に変更し、aria-label / aria-controls / aria-expanded を付けよう -->
-      <button aria-label="メニューを開く" type="button" class="hamburger" id="js-hamburger">
-        <span class="hamburger__line"></span>
+      <button aria-label="メニューを開く" aria-controls="global-nav" aria-expanded="false" type="button" class="hamburger" id="js-hamburger">
+        <span class="hamburger__line" aria-hidden="true"></span>
       </button>
 
       <!-- TODO [Step 6-2]: <nav> に aria-label="メインメニュー" を付けよう -->
-      <nav class="gnav" id="global-nav">
+      <nav class="gnav" id="global-nav" aria-label="メインメニュー">
         <ul class="gnav__list">
           <li class="gnav__item"><a class="gnav__link" href="#events">イベント案内</a></li>
           <li class="gnav__item"><a class="gnav__link" href="#faq">よくある質問</a></li>
