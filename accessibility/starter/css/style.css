@@ -178,6 +178,7 @@ img {
   color: #cbd5e1;
   font-size: 0.75rem;
   font-weight: bold;
+  text-transform: uppercase;
 }
 .card__title {
   color: #0f172a;
