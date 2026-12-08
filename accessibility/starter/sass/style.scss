@@ -4,14 +4,14 @@
 // --- Variables ---
 // ❌ TODO [Step 3-1]: 文字色が薄すぎてコントラスト比（4.5:1）を満たしていません！
 // $color-text を #334155 に、$color-muted を #475569 に濃くして視認性を確保しよう！
-$color-text: #94a3b8;
-$color-muted: #cbd5e1;
+$color-text: #334155;
+$color-muted: #475569;
 $color-base: #f8fafc;
 $color-white: #ffffff;
 $color-main: #0f766e;
 $color-dark: #0f172a;
 // ❌ TODO [Step 3-1]: 薄いピンク寄りのアクセントは白文字・白背景とのコントラスト不足！ #b45309 等に濃くしよう
-$color-accent: #f59e0b;
+$color-accent: #b45309;
 $color-border: #cbd5e1;
 
 $font-size-base: 16;
@@ -308,7 +308,7 @@ img {
     padding: rem(16) rem(20);
     border: 1px solid #fecaca;
     border-radius: rem(8);
-    background-color: #fef2f2;
+    background-color: #fffefe;
     color: #dc2626;
     font-weight: bold;
     text-align: center;

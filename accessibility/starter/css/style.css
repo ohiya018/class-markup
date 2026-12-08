@@ -1,6 +1,6 @@
 body {
   background-color: #f8fafc;
-  color: #94a3b8;
+  color: #334155;
   font-size: 1rem;
   font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif;
   line-height: 1.75;
@@ -110,7 +110,7 @@ img {
 }
 .intro__catch {
   margin-bottom: 0.5rem;
-  color: #f59e0b;
+  color: #b45309;
   font-size: 0.8125rem;
   font-weight: bold;
   letter-spacing: 0.1em;
@@ -175,7 +175,7 @@ img {
   padding: 0.25rem 0.625rem;
   border-radius: 0.25rem;
   background-color: #e2e8f0;
-  color: #cbd5e1;
+  color: #475569;
   font-size: 0.75rem;
   font-weight: bold;
   text-transform: uppercase;
@@ -229,7 +229,7 @@ img {
   padding: 1rem 1.25rem;
   border: 1px solid #fecaca;
   border-radius: 0.5rem;
-  background-color: #fef2f2;
+  background-color: #fffefe;
   color: #dc2626;
   font-weight: bold;
   text-align: center;
@@ -327,7 +327,7 @@ img {
 }
 .form__hint {
   font-size: 0.8125rem;
-  color: #94a3b8;
+  color: #334155;
 }
 
 .access {
