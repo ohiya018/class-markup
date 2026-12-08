@@ -403,10 +403,10 @@ img {
     color: $color-dark;
     font-weight: bold;
     cursor: pointer;
+    list-style: revert;
   }
 
   &__answer {
-    display: none;
     padding: 0 rem(24) rem(20);
     border-top: 1px solid $color-base;
     padding-top: rem(16);

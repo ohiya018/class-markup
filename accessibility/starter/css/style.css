@@ -321,9 +321,9 @@ img {
   color: #0f172a;
   font-weight: bold;
   cursor: pointer;
+  list-style: revert;
 }
 .faq__answer {
-  display: none;
   padding: 0 1.5rem 1.25rem;
   border-top: 1px solid #f8fafc;
   padding-top: 1rem;

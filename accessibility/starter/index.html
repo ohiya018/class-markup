@@ -124,14 +124,14 @@
 
         <!-- TODO [Step 6-1]: <div> で作られた自作アコーディオンはキーボードで操作できないため、HTML標準の <details> と <summary> に書き換えよう -->
         <div class="faq__list">
-          <div class="faq__item js-accordion">
-            <div class="faq__question">車椅子やベビーカーでの入館はできますか？</div>
-            <div class="faq__answer">はい、全館バリアフリー設計となっており、エレベーターと多目的トイレをご利用いただけます。</div>
-          </div>
-          <div class="faq__item js-accordion">
-            <div class="faq__question">大きな文字の本や音声図書は借りられますか？</div>
-            <div class="faq__answer">はい、1階カウンターにて大活字本・点字図書・デイジー（録音図書）の貸出を行っております。</div>
-          </div>
+          <details class="faq__item js-accordion">
+            <summary class="faq__question">車椅子やベビーカーでの入館はできますか？</summary>
+            <p class="faq__answer">はい、全館バリアフリー設計となっており、エレベーターと多目的トイレをご利用いただけます。</p>
+          </details>
+          <details class="faq__item js-accordion">
+            <summary class="faq__question">大きな文字の本や音声図書は借りられますか？</summary>
+            <p class="faq__answer">はい、1階カウンターにて大活字本・点字図書・デイジー（録音図書）の貸出を行っております。</p>
+          </details>
         </div>
       </div>
     </section>
