@@ -18,11 +18,11 @@
       <h1 class="header__logo">
         <a href="./index.html">
           <!-- TODO [Step 2-1]: リンク内の画像なので、altに「MORI LIBRARY ホームへ」を指定しよう -->
-          <img src="./images/logo.svg" width="210" height="36">
+          <img src="./images/logo.svg" width="210" height="36" alt="MORI LIBRARY ホームへ">
         </a>
       </h1>
 
-      <!-- TODO [Step 1-2 & 6-2]: <div> ではなく <button type="button"> に変更し、aria-label / aria-controls / aria-expanded を付けよう -->
+      <!-- TODO [Step 1-2 & 6-2]: <div> ではなく <button type=" button"> に変更し、aria-label / aria-controls / aria-expanded を付けよう -->
       <button type="button" class="hamburger" id="js-hamburger">
         <span class="hamburger__line"></span>
       </button>
@@ -46,7 +46,7 @@
       <div class="hero__inner">
         <div class="hero__visual">
           <!-- TODO [Step 2-1]: 画像の意味が伝わる alt 属性を設定しよう -->
-          <img src="./images/pic_hero.webp" width="1200" height="520">
+          <img src="./images/pic_hero.webp" width="1200" height="520" alt="緑と光に包まれたMORI LIBRARYの閲覧スペース">
         </div>
         <div class="hero__body intro intro--center">
           <!-- TODO [Step 2-2 (4-4 ②)]: HTMLに直接大文字（NEWS / COMMUNITY）と書かず、自然な表記にしてCSSの text-transform: uppercase; にしよう -->
@@ -54,7 +54,7 @@
           <!-- TODO [Step 1-1]: <h1> の次なので <h3> ではなく <h2>（見出し階層を飛ばさない）にしよう -->
           <h2 class="intro__title">だれでも心地よく過ごせる、ひらかれた図書館へ。</h2>
           <!-- TODO [Step 2-1]: 装飾目的の区切り画像なので alt=""（空のalt）にしよう -->
-          <img class="intro__deco" src="./images/deco_line.svg" alt="飾り線" width="120" height="8">
+          <img class="intro__deco" src="./images/deco_line.svg" alt="" width="120" height="8">
           <p class="intro__text">
             本を読む人、調べものをする人、休日に立ち寄る人。すべての利用者が安心して使える空間と情報をお届けします。
           </p>
@@ -86,7 +86,7 @@
               <a class="card__link" href="#contact">
                 こちら
                 <!-- TODO [Step 2-1]: 装飾用の矢印SVGには aria-hidden="true" を付けよう -->
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none">
                   <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </a>
@@ -104,7 +104,7 @@
               <!-- TODO [Step 2-2]: 外部リンク/PDFを新しいタブで開く場合は事前予告（新しいタブで開きます）を付けよう -->
               <a class="card__link" href="./images/logo.svg" target="_blank">
                 資料一覧（PDF）
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none">
                   <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
                 </svg>
               </a>
