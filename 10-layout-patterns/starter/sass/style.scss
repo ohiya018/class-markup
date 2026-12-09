@@ -354,6 +354,9 @@ code {
   gap: rem(20);
 
   // TODO [3-3]: PC（@include mq(md)）で grid-template-columns: repeat(3, 1fr); と grid-auto-rows を設定しよう
+  @include mq() {
+    grid-template-columns: repeat(3, 1fr);
+  }
 
   &__item {
     padding: rem(28);
@@ -381,6 +384,10 @@ code {
       }
 
       // TODO [3-3]: PC時のみ grid-column: span 2; grid-row: span 2; を追加しよう！
+      @include mq() {
+        grid-column: span 2;
+        grid-row: span 2;
+      }
     }
 
     &--wide {
@@ -388,6 +395,9 @@ code {
       border-color: #bfdbfe;
 
       // TODO [3-3]: PC時のみ grid-column: span 2; を追加しよう！
+      @include mq() {
+        grid-column: span 2;
+      }
     }
   }
 

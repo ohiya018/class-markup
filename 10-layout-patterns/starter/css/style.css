@@ -261,6 +261,11 @@ code {
   display: grid;
   gap: 1.25rem;
 }
+@media (width >= 700px) {
+  .bento {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 .bento__item {
   padding: 1.75rem;
   background-color: #ffffff;
@@ -284,9 +289,20 @@ code {
   color: #ffffff;
   font-size: 1.5rem;
 }
+@media (width >= 700px) {
+  .bento__item--large {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+}
 .bento__item--wide {
   background-color: #eff6ff;
   border-color: #bfdbfe;
+}
+@media (width >= 700px) {
+  .bento__item--wide {
+    grid-column: span 2;
+  }
 }
 .bento__tag {
   display: inline-block;
