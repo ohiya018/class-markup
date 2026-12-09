@@ -241,20 +241,44 @@ code {
   padding: rem(48) 0 rem(64);
   overflow-x: clip;
 
+  //SPのデザイン
+  display: grid;
+  grid-template-columns: 6% 1fr 6%;
+  row-gap: rem(32);
+
+  @include mq() {
+    grid-template-columns: minmax(6%, 1fr) minmax(0, rem(600)) minmax(0, 600) minmax(6%, 1fr);
+    align-items: center;
+    row-gap: 0;
+  }
+
   // TODO [3-1]: SPは「6% 1fr 6%」、PC（@include mq(md)）は4列フルブリードトラックを設定しよう！
 
   &__watermark {
     display: none;
-
     // TODO [7-1]: PC時のみ背後に巨大な透かし文字を絶対配置しよう
   }
 
   &__body {
     // TODO [3-1]: grid-column: 2 / 3; を指定しよう
+    grid-column: 2/3;
+
+    @include mq() {
+      padding-right: rem(48);
+    }
   }
 
   &__visual {
     // TODO [3-1]: SPは「2 / 3」、PCは「3 / 5」で右端まで伸ばそう
+    grid-column: 2/3;
+
+    @include mq() {
+      grid-column: 3/5;
+    }
+
+    img {
+      width: 100%;
+    }
   }
 }
 

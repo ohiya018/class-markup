@@ -163,10 +163,40 @@ code {
   position: relative;
   padding: 3rem 0 4rem;
   overflow-x: clip;
+  display: grid;
+  grid-template-columns: 6% 1fr 6%;
+  row-gap: 2rem;
+}
+@media (width >= 700px) {
+  .hero-bleed {
+    grid-template-columns: minmax(6%, 1fr) minmax(0, 37.5rem) minmax(0, 600) minmax(6%, 1fr);
+    align-items: center;
+    row-gap: 0;
+  }
 }
 .hero-bleed__watermark {
   display: none;
 }
+.hero-bleed__body {
+  grid-column: 2/3;
+}
+@media (width >= 700px) {
+  .hero-bleed__body {
+    padding-right: 3rem;
+  }
+}
+.hero-bleed__visual {
+  grid-column: 2/3;
+}
+@media (width >= 700px) {
+  .hero-bleed__visual {
+    grid-column: 3/5;
+  }
+}
+.hero-bleed__visual img {
+  width: 100%;
+}
+
 .plans {
   padding: 4.5rem 0;
 }
