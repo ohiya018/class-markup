@@ -375,7 +375,8 @@ code {
 }
 .slanted__visuals {
   display: grid;
-  gap: 1rem;
+  grid-template-columns: repeat(12, 1fr);
+  align-items: end;
 }
 .slanted__card {
   overflow: hidden;
@@ -384,6 +385,17 @@ code {
 }
 .slanted__card img {
   width: 100%;
+}
+.slanted__card--main {
+  grid-column: 3/13;
+  grid-row: 1;
+  z-index: 1;
+}
+.slanted__card--sub {
+  grid-column: 1/8;
+  grid-row: 1;
+  z-index: 2;
+  transform: translateY(1.5rem);
 }
 
 .protrude {

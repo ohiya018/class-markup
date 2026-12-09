@@ -474,7 +474,8 @@ code {
   &__visuals {
     // TODO [4-1]: repeat(12, 1fr) のグリッドで2枚のカードを重ねよう！
     display: grid;
-    gap: rem(16);
+    grid-template-columns: repeat(12, 1fr);
+    align-items: end;
   }
 
   &__card {
@@ -487,6 +488,18 @@ code {
     }
 
     // TODO [4-1]: &--main と &--sub に grid-column / grid-row / z-index を設定しよう
+    &--main {
+      grid-column: 3/13;
+      grid-row: 1;
+      z-index: 1;
+    }
+
+    &--sub {
+      grid-column: 1/8;
+      grid-row: 1;
+      z-index: 2;
+      transform: translateY(rem(24));
+    }
   }
 }
 
