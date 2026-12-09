@@ -435,6 +435,7 @@ code {
   &__item {
     margin-bottom: rem(20);
     // TODO [3-4]: break-inside: avoid; を追加してカードが途中で千切れるのを防ごう！
+    break-inside: avoid;
 
     img {
       width: 100%;

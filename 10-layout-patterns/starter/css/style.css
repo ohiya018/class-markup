@@ -338,6 +338,8 @@ code {
 }
 .masonry__item {
   margin-bottom: 1.25rem;
+  -moz-column-break-inside: avoid;
+       break-inside: avoid;
 }
 .masonry__item img {
   width: 100%;
