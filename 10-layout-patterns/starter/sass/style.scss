@@ -311,6 +311,10 @@ code {
   background-color: $color-white;
 
   // TODO [3-2]: PC時のみ grid-template-rows: subgrid; と grid-row: span 4; を追加しよう！
+  @include mq() {
+    grid-template-rows: subgrid;
+    grid-row: span 4;
+  }
 
   &__pic img {
     width: 100%;

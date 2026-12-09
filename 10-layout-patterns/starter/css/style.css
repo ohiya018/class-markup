@@ -223,6 +223,12 @@ code {
   border: 1px solid #e2e8f0;
   background-color: #ffffff;
 }
+@media (width >= 700px) {
+  .plan-card {
+    grid-template-rows: subgrid;
+    grid-row: span 4;
+  }
+}
 .plan-card__pic img {
   width: 100%;
 }
