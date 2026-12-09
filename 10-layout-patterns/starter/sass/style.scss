@@ -425,6 +425,12 @@ code {
 
 .masonry {
   // TODO [3-4]: column-count: 1;（PC時: 3）と column-gap: rem(20); を設定しよう！
+  column-count: 1;
+  column-gap: rem(20);
+
+  @include mq() {
+    column-count: 3;
+  }
 
   &__item {
     margin-bottom: rem(20);

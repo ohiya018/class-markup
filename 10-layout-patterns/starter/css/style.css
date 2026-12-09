@@ -324,6 +324,18 @@ code {
   margin-right: auto;
 }
 
+.masonry {
+  -moz-column-count: 1;
+       column-count: 1;
+  -moz-column-gap: 1.25rem;
+       column-gap: 1.25rem;
+}
+@media (width >= 700px) {
+  .masonry {
+    -moz-column-count: 3;
+         column-count: 3;
+  }
+}
 .masonry__item {
   margin-bottom: 1.25rem;
 }
