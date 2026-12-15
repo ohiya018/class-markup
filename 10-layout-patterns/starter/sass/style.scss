@@ -533,6 +533,10 @@ code {
     z-index: 2;
 
     // TODO [4-2]: PC時のみ margin-top: rem(-140); margin-bottom: rem(-140); を追加しよう！
+    @include mq() {
+      margin-top: rem(-140);
+      margin-bottom: rem(-140);
+    }
 
     img {
       width: 100%;
@@ -567,6 +571,11 @@ code {
   margin-top: rem(16);
 
   // TODO [4-3]: position: relative; z-index: 2; width: 90%; margin: rem(-48) auto 0; で写真に食い込ませよう！
+  width: 90%;
+  margin: rem(-48) auto 0;
+  position: relative;
+  z-index: 2;
+  /* z-indexはpositionと一緒に指定する */
 
   h3 {
     color: $color-title;
@@ -580,8 +589,14 @@ code {
 //  4-4: linear-gradient 50% 分割背景
 // =================================================================
 .half-bg {
-  padding: rem(72) 0;
+  padding: rem(64) 0;
   // TODO [4-4]: background: linear-gradient(to bottom, #e2e8f0 0%, #e2e8f0 50%, $color-white 50%, $color-white 100%); を設定しよう！
+  background: linear-gradient(to bottom,
+      #f00 0%,
+      #f00 50%,
+      #00f 50%,
+      #00f 100%);
+
 
   &__inner {
     @include inner();
@@ -642,6 +657,11 @@ code {
     gap: rem(16);
 
     // TODO [4-5]: PC時のみ display: block; position: relative; aspect-ratio: 672 / 320; に切り替えよう！
+    @include mq(md) {
+      display: block;
+      position: relative;
+      aspect-ratio: 672 / 320;
+    }
   }
 
   &__card {
@@ -654,6 +674,30 @@ code {
     }
 
     // TODO [4-5]: PC時のみ position: absolute; width: 44%; にし、&:nth-child(1)〜(4) で座標を指定しよう！
+    @include mq(md) {
+      position: absolute;
+      width: 44%;
+
+      &:nth-child(1) {
+        top: 6%;
+        left: 2%;
+      }
+
+      &:nth-child(2) {
+        top: 0%;
+        right: 4%;
+      }
+
+      &:nth-child(3) {
+        bottom: 4%;
+        left: 14%;
+      }
+
+      &:nth-child(4) {
+        bottom: 10%;
+        right: 0%;
+      }
+    }
   }
 }
 
@@ -838,6 +882,9 @@ code {
   color: $color-title;
 
   // TODO [7-2]: color: transparent; -webkit-text-stroke: 1.5px rgba($color-title, 0.45); を設定しよう！
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba($color-title, 0.25);
+
 }
 
 .marker {
