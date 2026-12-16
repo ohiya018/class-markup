@@ -257,6 +257,21 @@ code {
   &__watermark {
     display: none;
     // TODO [7-1]: PC時のみ背後に巨大な透かし文字を絶対配置しよう
+
+    @include mq(md) {
+      display: block;
+      position: absolute;
+      top: rem(24);
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: clamp(rem(80), 12vw, rem(160));
+      font-weight: 900;
+      letter-spacing: ls(40);
+      color: rgba($color-title, 0.04);
+      white-space: nowrap;
+      pointer-events: none; // テキスト選択やクリックの邪魔をしない
+      z-index: 0;
+    }
   }
 
   &__body {

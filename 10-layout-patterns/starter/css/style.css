@@ -178,6 +178,22 @@ code {
 .hero-bleed__watermark {
   display: none;
 }
+@media (width >= 700px) {
+  .hero-bleed__watermark {
+    display: block;
+    position: absolute;
+    top: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: clamp(5rem, 12vw, 10rem);
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    color: rgba(15, 23, 42, 0.04);
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 0;
+  }
+}
 .hero-bleed__body {
   grid-column: 2/3;
 }
